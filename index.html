@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoyo | Coder & Editor</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f0a1f;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://i.imgur.com/your-nagi-image-link.jpg') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+    .hero-text h1 {
+      font-size: 4.5rem;
+      background: linear-gradient(90deg, #a855f7, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-text p {
+      font-size: 1.5rem;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    section { padding: 80px 20px; }
+    .container { max-width: 1100px; margin: 0 auto; }
+
+    h2 {
+      font-size: 2.8rem;
+      text-align: center;
+      margin-bottom: 50px;
+      background: linear-gradient(90deg, #c026d3, #6366f1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .about {
+      background: #1a1433;
+      text-align: center;
+    }
+
+    .skills {
+      background: #0f0a1f;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .skill-card {
+      background: #1f1847;
+      padding: 20px 40px;
+      border-radius: 15px;
+      font-size: 1.3rem;
+      border: 2px solid #8b5cf6;
+    }
+
+    .projects {
+      background: #1a1433;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+    }
+    .project-card {
+      background: #1f1847;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+    .project-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(168, 85, 247, 0.6);
+    }
+    .project-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #0a0617;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <div class="hero-text">
+      <h1>SHOYO</h1>
+      <p>Coder by Day • Editor by Night</p>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section class="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p style="max-width: 700px; margin: 0 auto; font-size: 1.2rem;">
+        Crafting efficient code by day and cinematic cuts by night. I build responsive applications and edit engaging content with a focus on precision and high-energy aesthetics.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill-card">Coding / Development</div>
+        <div class="skill-card">Video Editing</div>
+        <div class="skill-card">Photoshop</div>
+        <div class="skill-card">Premiere Pro</div>
+        <div class="skill-card">Motion Graphics</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects">
+    <div class="container">
+      <h2>Featured Works</h2>
+      <div class="projects-grid">
+        
+        <div class="project-card">
+          <img src="NAGI PLAYZ 5.png" alt="Nagi Playz">
+          <div style="padding:20px;">
+            <h3>NAGI PLAYZ</h3>
+            <p>Branding & Thumbnail Design</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="pro 3.png" alt="Sheek">
+          <div style="padding:20px;">
+            <h3>SHEEK</h3>
+            <p>Portrait & Aesthetic Thumbnail</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="maxfun.png" alt="Max Fun">
+          <div style="padding:20px;">
+            <h3>MAX FUN</h3>
+            <p>One Piece Style Thumbnail</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="about">
+    <div class="container">
+      <h2>Get In Touch</h2>
+      <p style="text-align:center; font-size:1.3rem;">
+        📧 <strong>utkarshrathod010@gmail.com</strong>
+      </p>
+      <p style="text-align:center; margin-top:20px;">
+        Feel free to reach out for collaborations, projects, or just to say hi!
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Shoyo • Made with 🔥</p>
+  </footer>
+
+</body>
+</html>
